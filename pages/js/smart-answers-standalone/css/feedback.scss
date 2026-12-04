@@ -1,0 +1,117 @@
+// Lightweight feedback controls shared by the standard and styled pages.
+@import "./colors.scss";
+
+#feedbackWidgetContainer {
+  margin-top: 16px;
+}
+
+.searchstax-lightweight-widget-container {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.searchstax-lightweight-widget-container
+  .searchstax-lightweight-widget-thumbs-up,
+.searchstax-lightweight-widget-container
+  .searchstax-lightweight-widget-thumbs-down {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: $transparent;
+  cursor: pointer;
+}
+
+.searchstax-lightweight-widget-container
+  .searchstax-lightweight-widget-thumbs-up
+  svg,
+.searchstax-lightweight-widget-container
+  .searchstax-lightweight-widget-thumbs-down
+  svg {
+  stroke: var(--feedback-icon-color, $feedback-icon-fallback);
+  transition: stroke 160ms ease-out;
+}
+
+.searchstax-lightweight-widget-container
+  .searchstax-lightweight-widget-thumbs-up:hover
+  svg,
+.searchstax-lightweight-widget-container
+  .searchstax-lightweight-widget-thumbs-up.active
+  svg,
+.searchstax-lightweight-widget-container
+  .searchstax-lightweight-widget-thumbs-down:hover
+  svg,
+.searchstax-lightweight-widget-container
+  .searchstax-lightweight-widget-thumbs-down.active
+  svg {
+  stroke: var(--feedback-active-color, $feedback-active-fallback);
+}
+
+.searchstax-lightweight-widget-container
+  .searchstax-lightweight-widget-thumbs-up:focus-visible,
+.searchstax-lightweight-widget-container
+  .searchstax-lightweight-widget-thumbs-down:focus-visible {
+  outline: 3px solid var(--feedback-focus-color, $feedback-focus-fallback);
+  outline-offset: 2px;
+}
+
+.searchstax-lightweight-widget-container
+  .searchstax-lightweight-widget-separator,
+.searchstax-answer-footer .searchstax-lightweight-widget-separator-inline {
+  width: 1px;
+  height: 17px;
+  background-color: var(
+    --feedback-separator-color,
+    $feedback-separator-fallback
+  );
+}
+
+.searchstax-lightweight-widget-container
+  .searchstax-lightweight-widget-separator {
+  margin: 0 7px;
+}
+
+.searchstax-answer-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0;
+}
+
+.searchstax-lightweight-widget-separator-inline {
+  margin: 0 10px;
+}
+
+/* The base theme gives the footer separator a 20px top margin; match the
+   feedback buttons' 16px offset so all footer centres align. */
+.searchstax-answer-wrap
+  .searchstax-answer-footer
+  .searchstax-lightweight-widget-separator-inline {
+  margin-top: 16px;
+}
+
+/* Keep the disclaimer vertically centred with the 44px feedback buttons.
+   The widget container carries a 16px top margin, so matching it here lines
+   the text centre up with the thumbs icons. */
+.searchstax-answer-footer .searchstax-disclaimer {
+  margin: 16px 0 0;
+  color: var(--feedback-muted-color, $feedback-muted-fallback);
+  font-size: 13px;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .searchstax-lightweight-widget-container
+    .searchstax-lightweight-widget-thumbs-up
+    svg,
+  .searchstax-lightweight-widget-container
+    .searchstax-lightweight-widget-thumbs-down
+    svg {
+    transition: none;
+  }
+}

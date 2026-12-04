@@ -1,31 +1,9 @@
 import { Searchstax } from "@searchstax-inc/searchstudio-ux-js";
-
+import { config } from "./config";
 
 const searchstax = new Searchstax();
 
-function makeId(length: number) {
-  let result = "";
-  const characters =
-    "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
-  const charactersLength = characters.length;
-  for (let i = 0; i < length; i++) {
-    result += characters.charAt(Math.floor(Math.random() * charactersLength));
-  }
-  return result;
-}
-
-searchstax.initialize({
-  searchURL: "",
-  suggesterURL: "",
-  language: "en",
-  questionURL: "https://search-ai-us.searchstax.com/api/v1/1442/answer/",
-  searchAuth: "b065448ad1484e205f4851f0ce89d128e704e2f4",
-  authType: "token",
-  analyticsBaseUrl: "https://analytics-us.searchstax.com",
-  trackApiKey: "DPAOKNB9c5chZZDwN1Il9dLUCLMGF1ggehy0dWewZwk",
-  model: "Default",
-  sessionId: makeId(25),
-});
+searchstax.initialize(config);
 searchstax.addAnswerWidget("searchstax-answer-container", {
   templates: {
     main: {
@@ -69,6 +47,7 @@ searchstax.addAnswerWidget("searchstax-answer-container", {
         `,
     },
   },
+  isFullScreenConversation: false,
   feedbackwidget: {
     renderFeedbackWidget: true,
     thumbsUpValue: 10,
@@ -91,8 +70,6 @@ searchstax.addAnswerWidget("searchstax-answer-container", {
   },
 });
 
-
-
 function triggerSearchStaxReload(query: string) {
   searchstax.dataLayer.setSearchObject({
     ...searchstax.dataLayer.searchObject,
@@ -103,8 +80,12 @@ function triggerSearchStaxReload(query: string) {
 
 // ondocument load
 window.onload = function () {
-  const customQueryInput = document.getElementById("custom-query-input") as HTMLInputElement;
-  const customSearchButton = document.getElementById("custom-search-button") as HTMLButtonElement;
+  const customQueryInput = document.getElementById(
+    "custom-query-input",
+  ) as HTMLInputElement;
+  const customSearchButton = document.getElementById(
+    "custom-search-button",
+  ) as HTMLButtonElement;
 
   customSearchButton.addEventListener("click", function () {
     const query = customQueryInput.value;
