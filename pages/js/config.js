@@ -1,18 +1,28 @@
 const initConfig = {
   acceleratorSample: {
-   language: "en",
-  searchURL:
-    "https://searchcloud-staging-13-ap-southeast-2.searchstax.co/138/sacorpsitedonotdelete-13853/emselect",
-  suggesterURL:
-    "https://searchcloud-staging-13-ap-southeast-2.searchstax.co/138/sacorpsitedonotdelete-13853_suggester/emsuggest",
-  searchAuth: "9ce88fb2e5f9977ae77cf755946714d2d6a04b35",
-  trackApiKey: "lfH9zJaHinjFb0pTCiVim2GFgFftRtTy82HJZvUOWlg",
-  authType: "token",
-  analyticsBaseUrl: "https://analytics-us-west-staging-2.searchstax.co",
-  questionURL:
-    "https://search-ai-us-west-staging-2.searchstax.co/api/v1/13853/answer/",
-  analyticsSrc:
-    "https://static-staging.searchstax.co/studio-js/v4.2.75/js/studio-analytics.js"
+    language: "en",
+    model: "Main Profile",
+    searchURL:
+      "https://searchcloud-staging-3-us-east-1.searchstax.co/138/corpsitednrcrawlerdnd-6246/emselect",
+    suggesterURL:
+      "https://searchcloud-staging-3-us-east-1.searchstax.co/138/corpsitednrcrawlerdnd-6246_suggester/emsuggest",
+    trackApiKey: "CKHcsBBTMKtH1xWxhw76Tt3bpgbMAbKwlnyHginyoGc",
+    searchAuth: "7e6c816ba15a9f4917046f4d2967eef13d2a5a9f",
+    authType: "token",
+    relatedSearchesURL:
+      "https://staging.searchstax.co/api/v1/6246/related-search/",
+    relatedSearchesAPIKey: "0302d21778dbd2d6ff1b01b39169303bdcaad3a7",
+    analyticsBaseUrl: "https://analytics-us-west-staging.searchstax.co",
+    analyticsSrc:
+      "https://static-staging.searchstax.co/studio-js/v4/js/studio-analytics.js",
+    questionURL:
+      "https://search-ai-us-west-staging.searchstax.co/api/v1/6246/answer/",
+    appId: "6246",
+  },
+  acceleratorRelatedSearchSample: {
+    relatedSearchesURL:
+      "https://staging.searchstax.co/api/v1/3182/related-search/",
+    relatedSearchesAPIKey: "055651fc679c8492ab98badd08ee6c6f2d8e25ce",
   },
   jobSearchSample: {
     language: "en",
