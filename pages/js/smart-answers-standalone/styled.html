@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A styled standalone example of the SearchStax Smart Answers widget with a polished inline answer and an inline follow-up conversation."
+    />
+    <title>Searchstax Smart Answers — Styled Conversation Demo</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="module" src="/src/styled.ts"></script>
+
+    <style lang="scss">
+      @import "css/styled.scss";
+    </style>
+  </head>
+  <body class="styled-page">
+    <a class="skip-link" href="#custom-search-form">Skip to the search form</a>
+
+    <header class="page-header">
+      <a class="brand" href="styled.html"
+        >SearchStax <span>Smart Answers</span></a
+      >
+      <nav class="sample-nav" aria-label="Sample versions">
+        <a class="nav-link" href="index.html">Standard version</a>
+      </nav>
+    </header>
+
+    <main id="search-main" class="container">
+      <section class="hero styled-hero" aria-labelledby="page-title">
+        <p class="eyebrow">Immersive answer experience</p>
+        <h1 id="page-title">Ask once. Keep the conversation going.</h1>
+        <p class="lede">
+          A styled take on the standalone Smart Answers integration. Ask a
+          question to see an inline, cited answer, then keep asking follow-ups
+          in the same conversation thread under the answer.
+        </p>
+      </section>
+
+      <section class="search-card" aria-label="Ask a question">
+        <form
+          id="custom-search-form"
+          class="search-form"
+          role="search"
+          tabindex="-1"
+        >
+          <label class="search-label" for="custom-query-input">
+            What do you want to understand?
+          </label>
+          <div class="search-row">
+            <input
+              id="custom-query-input"
+              name="query"
+              type="text"
+              autocomplete="off"
+              placeholder="Ask about the content on this site…"
+            />
+            <button id="custom-search-button" type="submit">Ask</button>
+          </div>
+          <p class="search-hint">
+            Answers are generated from the indexed site content. Citations stay
+            attached to the text, and the conversation field keeps follow-ups in
+            a thread under the answer.
+          </p>
+        </form>
+      </section>
+
+      <section
+        class="answer-section styled-answer-section"
+        aria-label="Smart Answers"
+      >
+        <div id="searchstax-answer-container"></div>
+      </section>
+
+      <aside class="styled-note">
+        <strong>Styled sample.</strong> Both pages initialize from the shared
+        sample configuration in <code>pages/js/config.js</code>, the same one
+        the Searchstax Accelerator page uses; only the styling differs. This
+        version adds a themed answer card and an inline follow-up conversation
+        with readable bubbles, keyboard-friendly controls and reduced-motion
+        support.
+      </aside>
+    </main>
+  </body>
+</html>

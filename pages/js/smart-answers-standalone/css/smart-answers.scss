@@ -1,0 +1,1057 @@
+/* -------------------------------------------------------------------------
+   Smart Answers widget styles
+   ------------------------------------------------------------------------- */
+/* Client-facing section: copy this file to style the Smart Answers widget.
+   Requires the base theme (mainTheme.css), colors.scss, and the --styled-*
+   token declarations from styled.scss. */
+
+@import "./colors.scss";
+
+/* Answer card */
+
+.styled-page .searchstax-answer-wrap {
+  position: relative;
+  margin-top: clamp(18px, 3vw, 26px);
+  padding: clamp(22px, 3vw, 32px) clamp(20px, 3vw, 34px);
+  border: 1px solid var(--styled-border);
+  border-radius: 24px;
+  background: var(--styled-surface);
+  box-shadow:
+    0 20px 50px $accent-shadow-10,
+    0 3px 10px $ink-shadow-05;
+}
+
+.styled-page .searchstax-answer-icon {
+  top: clamp(22px, 3vw, 28px);
+  left: clamp(20px, 3vw, 28px);
+  width: 20px;
+  height: 20px;
+  background-image: url("data:image/svg+xml,%3Csvg width='30' height='30' viewBox='0 0 30 30' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12.2665 19.8798L11.25 23.4375L10.2335 19.8798C9.6996 18.0111 8.23891 16.5504 6.37024 16.0165L2.8125 15L6.37024 13.9835C8.23891 13.4496 9.6996 11.9889 10.2335 10.1202L11.25 6.5625L12.2665 10.1202C12.8004 11.9889 14.2611 13.4496 16.1298 13.9835L19.6875 15L16.1298 16.0165C14.2611 16.5504 12.8004 18.0111 12.2665 19.8798Z' stroke='#{$svg-accent}' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M22.8236 10.8932L22.5 12.1875L22.1764 10.8932C21.7985 9.38166 20.6183 8.20146 19.1068 7.82358L17.8125 7.5L19.1068 7.17642C20.6183 6.79854 21.7985 5.61834 22.1764 4.10683L22.5 2.8125L22.8236 4.10683C23.2015 5.61834 24.3817 6.79854 25.8932 7.17642L27.1875 7.5L25.8932 7.82358C24.3817 8.20146 23.2015 9.38166 22.8236 10.8932Z' stroke='#{$svg-accent}' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M21.1178 25.7091L20.625 27.1875L20.1322 25.7091C19.8523 24.8693 19.1932 24.2102 18.3534 23.9303L16.875 23.4375L18.3534 22.9447C19.1932 22.6648 19.8523 22.0057 20.1322 21.1659L20.625 19.6875L21.1178 21.1659C21.3977 22.0057 22.0568 22.6648 22.8966 22.9447L24.375 23.4375L22.8966 23.9303C22.0568 24.2102 21.3977 24.8693 21.1178 25.7091Z' stroke='#{$svg-accent}' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-size: contain;
+  background-position: center;
+}
+
+.styled-page .searchstax-answer-title {
+  margin: 0 0 14px;
+  padding-left: 34px;
+  color: var(--styled-accent);
+  font-family: "Fraunces", serif;
+  font-size: clamp(1.2rem, 1.9vw, 1.5rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.styled-page .searchstax-answer-description {
+  color: var(--styled-body);
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(0.98rem, 1.1vw, 1.04rem);
+  line-height: 1.72;
+}
+
+.styled-page .searchstax-answer-description p {
+  margin: 0;
+}
+
+.styled-page .searchstax-answer-description p + p {
+  margin-top: 0.75em;
+}
+
+.styled-page .searchstax-answer-description ul,
+.styled-page .searchstax-answer-description ol {
+  margin: 0.7em 0;
+  padding-left: 1.4em;
+}
+
+.styled-page .searchstax-answer-description li {
+  margin-bottom: 0.4em;
+}
+
+.styled-page .searchstax-answer-description strong {
+  color: var(--styled-ink);
+}
+
+.styled-page .searchstax-answer-wrap a.searchstax-answer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  max-width: none;
+  margin: 0 0.12em;
+  padding: 4px 11px;
+  border: 1px solid var(--styled-border);
+  border-radius: 999px;
+  background: $answer-link-surface;
+  color: var(--styled-accent-strong);
+  font-family: "Manrope", sans-serif;
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: normal;
+  overflow: visible;
+  vertical-align: baseline;
+  transition:
+    background 160ms ease-out,
+    border-color 160ms ease-out;
+}
+
+.styled-page .searchstax-answer-wrap a.searchstax-answer-link::before {
+  content: "↗";
+  margin-right: 0;
+  font-size: 0.9em;
+  font-weight: 700;
+  line-height: 1;
+  vertical-align: baseline;
+}
+
+.styled-page .searchstax-answer-wrap a.searchstax-answer-link:hover {
+  border-color: var(--styled-accent);
+  background: $answer-link-hover-surface;
+  color: var(--styled-accent-strong);
+  text-decoration: underline;
+}
+
+.styled-page .searchstax-answer-wrap a.searchstax-answer-link:hover::before {
+  content: "↗";
+}
+
+.styled-page .searchstax-answer-wrap a.searchstax-answer-link:focus-visible {
+  outline: 3px solid var(--styled-focus);
+  outline-offset: 2px;
+}
+
+.styled-page .searchstax-answer-load-more-button-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.styled-page .searchstax-answer-load-more-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  min-height: 44px;
+  padding: 0 24px;
+  border: 1.5px solid var(--styled-accent);
+  border-radius: 999px;
+  background: $white;
+  color: var(--styled-accent-strong);
+  font-family: "Manrope", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: none;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: none;
+  transition:
+    background 160ms ease-out,
+    color 160ms ease-out,
+    transform 160ms ease-out;
+}
+
+.styled-page .searchstax-answer-load-more-button:hover {
+  background: var(--styled-accent);
+  color: $white;
+  transform: translateY(-1px);
+}
+
+.styled-page .searchstax-answer-load-more-button:focus-visible {
+  outline: 3px solid var(--styled-focus);
+  outline-offset: 2px;
+}
+
+.styled-page .searchstax-answer-footer {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--styled-border);
+}
+
+.styled-page .searchstax-disclaimer {
+  color: var(--styled-muted);
+  font-size: 0.8rem;
+}
+
+/* Inline follow-up conversation */
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container:not(
+    .searchstax-conversation-container-full-screen
+  ) {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border: 1px solid var(--styled-border);
+  border-radius: 18px;
+  background: $inline-conversation-surface;
+  overflow: visible;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container:not(
+    .searchstax-conversation-container-full-screen
+  )
+  .searchstax-conversation-input-container {
+  position: relative;
+  padding: 0;
+  background: $transparent;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container
+  .searchstax-conversation-input {
+  width: 100%;
+  padding: 13px 66px 13px 22px;
+  border: 1.5px solid var(--styled-border);
+  border-radius: 999px;
+  background: $white;
+  color: var(--styled-ink);
+  font-family: "Manrope", sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.4;
+  outline: none;
+  transition:
+    border-color 160ms ease-out,
+    box-shadow 160ms ease-out;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container
+  .searchstax-conversation-input::placeholder {
+  color: var(--styled-muted);
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container
+  .searchstax-conversation-input:focus {
+  border-color: var(--styled-accent);
+  background: $white;
+  box-shadow: 0 0 0 3px var(--styled-accent);
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container
+  .searchstax-conversation-search-icon {
+  width: 38px;
+  height: 38px;
+  right: 14px;
+  border-radius: 999px;
+  background-color: var(--styled-accent);
+  background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4 10h12M11 5l5 5-5 5' stroke='#{$svg-white}' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-size: 55%;
+  background-position: center;
+  transition:
+    background-color 160ms ease-out,
+    transform 160ms ease-out;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container
+  .searchstax-conversation-search-icon:hover {
+  background-color: var(--styled-accent-strong);
+  transform: translateY(-50%) scale(1.04);
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container
+  .searchstax-conversation-search-icon:focus-visible {
+  outline: 3px solid var(--styled-focus);
+  outline-offset: 3px;
+}
+
+/* Inline bubbles match the full-screen conversation. The base theme styles the
+   inline follow-ups differently (navy question bubble, gray answer bubble, and
+   a 1px separator line above the input), so the two modes read as two designs.
+   These rules give the inline thread the full-screen look instead. */
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container:not(
+    .searchstax-conversation-container-full-screen
+  )
+  .searchstax-conversation-separator {
+  display: none;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container:not(
+    .searchstax-conversation-container-full-screen
+  )
+  .searchstax-conversation-messages-container {
+  width: 100%;
+  margin: 0 0 4px;
+  padding-right: 0;
+  gap: clamp(12px, 1.8vw, 18px);
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container:not(
+    .searchstax-conversation-container-full-screen
+  )
+  .searchstax-conversation-messages-container-message {
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(0.95rem, 1.1vw, 1.04rem);
+  line-height: 1.65;
+  word-break: break-word;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container:not(
+    .searchstax-conversation-container-full-screen
+  )
+  .searchstax-conversation-messages-container-message:nth-child(odd) {
+  max-width: min(82%, 620px);
+  padding: 12px 22px;
+  border-radius: 22px 22px 6px 22px;
+  background: linear-gradient(
+    135deg,
+    var(--styled-accent) 0%,
+    var(--styled-accent-bright) 100%
+  );
+  color: $white;
+  font-weight: 600;
+  box-shadow: 0 10px 24px $accent-shadow-18;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container:not(
+    .searchstax-conversation-container-full-screen
+  )
+  .searchstax-conversation-messages-container-message:nth-child(even) {
+  padding: 20px 26px 18px;
+  border: 1px solid $message-border-light;
+  border-radius: 6px 22px 22px 22px;
+  background: $white-alpha-94;
+  color: var(--styled-body);
+  box-shadow: 0 10px 30px $dark-shadow-08;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container:not(
+    .searchstax-conversation-container-full-screen
+  )
+  .searchstax-conversation-messages-container-message:nth-child(even)
+  p {
+  margin: 0;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container:not(
+    .searchstax-conversation-container-full-screen
+  )
+  .searchstax-conversation-messages-container-message:nth-child(even)
+  p
+  + p {
+  margin-top: 0.65em;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container:not(
+    .searchstax-conversation-container-full-screen
+  )
+  .searchstax-conversation-messages-container-message:nth-child(even)
+  ul,
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container:not(
+    .searchstax-conversation-container-full-screen
+  )
+  .searchstax-conversation-messages-container-message:nth-child(even)
+  ol {
+  margin: 0.65em 0;
+  padding-left: 1.35em;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container:not(
+    .searchstax-conversation-container-full-screen
+  )
+  .searchstax-conversation-messages-container-message:nth-child(even)
+  li {
+  margin-bottom: 0.35em;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container:not(
+    .searchstax-conversation-container-full-screen
+  )
+  .searchstax-conversation-messages-container-message:nth-child(even)
+  .searchstax-conversation-caution-message {
+  color: $caution-text;
+  font-weight: 600;
+}
+
+/* Full-screen conversation */
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen {
+  position: fixed;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(
+    165deg,
+    $dialog-gradient-start-light 0%,
+    $dialog-gradient-mid-light 65%,
+    $dialog-gradient-end-light 100%
+  );
+  color: var(--styled-body);
+  overflow: hidden;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen[open] {
+  display: flex;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen::backdrop {
+  background: $dark-backdrop-55;
+  backdrop-filter: blur(8px);
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-full-screen-header {
+  flex: 0 0 auto;
+  height: auto;
+  min-height: 74px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 10px clamp(18px, 4vw, 48px);
+  column-gap: 16px;
+  border-bottom: 1px solid $white-alpha-14;
+  background: linear-gradient(
+    115deg,
+    $dark-header-gradient-start 0%,
+    $accent-base 100%
+  );
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-back-to-results {
+  justify-self: start;
+  padding: 9px 16px;
+  border: 1px solid $white-alpha-20;
+  border-radius: 999px;
+  background: $white-alpha-10;
+  color: $back-button-color-light;
+  font-family: "Manrope", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 160ms ease-out,
+    border-color 160ms ease-out;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-back-to-results::before {
+  content: "‹";
+  margin-right: 6px;
+  font-size: 1.1em;
+  line-height: 1;
+  vertical-align: -1px;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-back-to-results:hover {
+  border-color: $white-alpha-40;
+  background: $white-alpha-18;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-back-to-results:focus-visible {
+  outline: 3px solid $styled-focus-dark;
+  outline-offset: 3px;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-full-screen-title {
+  justify-self: center;
+  margin: 0;
+  color: $white;
+  font-family: "Fraunces", serif;
+  font-size: clamp(1.1rem, 1.9vw, 1.45rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-full-screen-header-spacer {
+  justify-self: end;
+  width: 120px;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-messages-container {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 1.8vw, 18px);
+  width: min(840px, calc(100% - clamp(36px, 8vw, 80px)));
+  margin: clamp(16px, 3vw, 28px) auto 0;
+  padding: 4px 6px clamp(14px, 3vw, 24px);
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-messages-container-message {
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(0.95rem, 1.1vw, 1.04rem);
+  line-height: 1.65;
+  word-break: break-word;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-messages-container-message:nth-child(odd) {
+  align-self: flex-end;
+  max-width: min(82%, 620px);
+  padding: 12px 22px;
+  border-radius: 22px 22px 6px 22px;
+  background: linear-gradient(
+    135deg,
+    var(--styled-accent) 0%,
+    var(--styled-accent-bright) 100%
+  );
+  color: $white;
+  font-weight: 600;
+  box-shadow: 0 10px 24px $accent-shadow-18;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-messages-container-message:nth-child(even) {
+  align-self: stretch;
+  padding: 20px 26px 18px;
+  border: 1px solid $message-border-light;
+  border-radius: 6px 22px 22px 22px;
+  background: $white-alpha-94;
+  color: var(--styled-body);
+  box-shadow: 0 10px 30px $dark-shadow-08;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-messages-container-message:nth-child(even)
+  p {
+  margin: 0;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-messages-container-message:nth-child(even)
+  p
+  + p {
+  margin-top: 0.65em;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-messages-container-message:nth-child(even)
+  ul,
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-messages-container-message:nth-child(even)
+  ol {
+  margin: 0.65em 0;
+  padding-left: 1.35em;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-messages-container-message:nth-child(even)
+  li {
+  margin-bottom: 0.35em;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-messages-container-message:nth-child(even)
+  .searchstax-conversation-caution-message {
+  color: $caution-text;
+  font-weight: 600;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-separator {
+  display: none;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-input-container {
+  flex: 0 0 auto;
+  padding: clamp(14px, 2vw, 20px) clamp(16px, 4vw, 48px)
+    clamp(16px, 2.4vw, 26px);
+  border-top: 1px solid var(--styled-border);
+  background: $white-alpha-90;
+  backdrop-filter: blur(10px);
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-input {
+  display: block;
+  width: min(840px, 100%);
+  margin: 0 auto;
+  padding: 14px 70px 14px 24px;
+  border: 1.5px solid var(--styled-border);
+  border-radius: 999px;
+  background: $white;
+  color: var(--styled-ink);
+  font-family: "Manrope", sans-serif;
+  font-size: 1rem;
+  line-height: 1.4;
+  outline: none;
+  transition:
+    border-color 160ms ease-out,
+    box-shadow 160ms ease-out;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-input::placeholder {
+  color: var(--styled-muted);
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-search-icon {
+  width: 38px;
+  height: 38px;
+  right: max(calc((100% - min(840px, 100%)) / 2 + 16px), 28px);
+  border-radius: 999px;
+  background-color: var(--styled-accent);
+  background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4 10h12M11 5l5 5-5 5' stroke='#{$svg-white}' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-size: 55%;
+  background-position: center;
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-search-icon:hover {
+  background-color: var(--styled-accent-strong);
+}
+
+.styled-page
+  .searchstax-answer-wrap
+  .searchstax-conversation-container.searchstax-conversation-container-full-screen
+  .searchstax-conversation-search-icon:focus-visible {
+  outline: 3px solid var(--styled-focus);
+  outline-offset: 3px;
+}
+
+/* -------------------------------------------------------------------------
+   Responsive overrides for the Smart Answers widget
+   ------------------------------------------------------------------------- */
+
+@media (max-width: 640px) {
+  .styled-page .searchstax-answer-wrap {
+    padding: 20px 18px;
+    border-radius: 18px;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-full-screen-header {
+    grid-template-columns: auto minmax(0, 1fr);
+    min-height: 64px;
+    padding: 10px 16px;
+    column-gap: 10px;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-full-screen-title {
+    justify-self: end;
+    text-align: right;
+    font-size: 1.05rem;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-full-screen-header-spacer {
+    display: none;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-messages-container {
+    width: calc(100% - 32px);
+    margin-top: 14px;
+    gap: 12px;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-messages-container-message:nth-child(odd) {
+    max-width: 100%;
+    padding: 10px 18px;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-messages-container-message:nth-child(even) {
+    padding: 16px 18px;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container:not(
+      .searchstax-conversation-container-full-screen
+    )
+    .searchstax-conversation-messages-container {
+    gap: 12px;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container:not(
+      .searchstax-conversation-container-full-screen
+    )
+    .searchstax-conversation-messages-container-message:nth-child(odd) {
+    max-width: 100%;
+    padding: 10px 18px;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container:not(
+      .searchstax-conversation-container-full-screen
+    )
+    .searchstax-conversation-messages-container-message:nth-child(even) {
+    padding: 16px 18px;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-input-container {
+    padding: 12px 16px 16px;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-input {
+    padding-right: 64px;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-search-icon {
+    right: 26px;
+  }
+}
+
+/* -------------------------------------------------------------------------
+   Short viewport overrides (full-screen conversation)
+   ------------------------------------------------------------------------- */
+
+@media (max-height: 300px) {
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen {
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-full-screen-header {
+    min-height: 0;
+    padding: 10px 16px;
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-full-screen-title {
+    justify-self: end;
+    text-align: right;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-full-screen-header-spacer {
+    display: none;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-messages-container {
+    flex: 0 0 auto;
+    overflow-y: visible;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-input-container {
+    flex: 0 0 auto;
+  }
+}
+
+/* -------------------------------------------------------------------------
+   Motion preferences for the Smart Answers widget
+   ------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .searchstax-answer-load-more-button,
+  .searchstax-conversation-input,
+  .searchstax-conversation-search-icon,
+  .searchstax-conversation-back-to-results {
+    transition: none;
+  }
+
+  .searchstax-answer-load-more-button:hover {
+    transform: none;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container
+    .searchstax-conversation-messages-container-message:last-child,
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container
+    .searchstax-conversation-messages-container-message.searchstax-conversation-answer-enter {
+    animation: none;
+  }
+}
+
+/* -------------------------------------------------------------------------
+   Dark mode overrides for the Smart Answers widget
+   ------------------------------------------------------------------------- */
+
+@media (prefers-color-scheme: dark) {
+  .styled-page .searchstax-answer-wrap {
+    background: var(--styled-surface);
+    box-shadow:
+      0 20px 50px $shadow-black-32,
+      0 3px 10px $shadow-black-18;
+  }
+
+  .styled-page .searchstax-answer-title {
+    color: var(--styled-accent-strong);
+  }
+
+  .styled-page .searchstax-answer-wrap a.searchstax-answer-link {
+    border-color: var(--styled-border);
+    background: $dark-surface-hover;
+    color: var(--styled-accent-strong);
+  }
+
+  .styled-page .searchstax-answer-wrap a.searchstax-answer-link:hover {
+    border-color: var(--styled-accent);
+    background: $dark-link-hover;
+  }
+
+  .styled-page .searchstax-answer-load-more-button {
+    border-color: var(--styled-accent);
+    background: $dark-surface-alt;
+    color: var(--styled-accent-strong);
+  }
+
+  .styled-page .searchstax-answer-load-more-button:hover {
+    background: var(--styled-accent);
+    color: $styled-page-dark;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container:not(
+      .searchstax-conversation-container-full-screen
+    ) {
+    background: $dark-surface-alt;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container
+    .searchstax-conversation-input {
+    border-color: var(--styled-border);
+    background: $dark-input-surface;
+    color: var(--styled-ink);
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container
+    .searchstax-conversation-input:focus {
+    border-color: var(--styled-accent);
+    background: $dark-surface-alt;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen {
+    background: linear-gradient(
+      165deg,
+      $dark-dialog-gradient-start 0%,
+      $dark-dialog-gradient-mid 70%,
+      $dark-dialog-gradient-end 100%
+    );
+    color: var(--styled-body);
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-messages-container-message:nth-child(odd) {
+    background: linear-gradient(
+      135deg,
+      $accent-base 0%,
+      $accent-gradient-end 100%
+    );
+    color: $white;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container:not(
+      .searchstax-conversation-container-full-screen
+    )
+    .searchstax-conversation-messages-container-message:nth-child(odd) {
+    background: linear-gradient(
+      135deg,
+      $accent-base 0%,
+      $accent-gradient-end 100%
+    );
+    color: $white;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container
+    .searchstax-conversation-search-icon {
+    background-color: $accent-base;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container
+    .searchstax-conversation-search-icon:hover {
+    background-color: $accent-deep;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen::backdrop {
+    background: $dark-backdrop-70;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-messages-container-message:nth-child(even) {
+    border-color: var(--styled-border);
+    background: $dark-message-bg;
+    color: var(--styled-body);
+    box-shadow: 0 10px 30px $shadow-black-28;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container:not(
+      .searchstax-conversation-container-full-screen
+    )
+    .searchstax-conversation-messages-container-message:nth-child(even) {
+    border-color: var(--styled-border);
+    background: $dark-message-bg;
+    color: var(--styled-body);
+    box-shadow: 0 10px 30px $shadow-black-28;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-input-container {
+    border-top-color: var(--styled-border);
+    background: $dark-input-container-bg;
+  }
+
+  .styled-page
+    .searchstax-answer-wrap
+    .searchstax-conversation-container.searchstax-conversation-container-full-screen
+    .searchstax-conversation-input {
+    border-color: var(--styled-border);
+    background: $dark-input-surface;
+    color: var(--styled-ink);
+  }
+}
