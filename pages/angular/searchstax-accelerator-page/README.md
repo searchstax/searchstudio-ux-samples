@@ -1,6 +1,10 @@
 # SearchstaxAcceleratorPage
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.9.
+This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.9 and has since been upgraded to Angular 22.
+
+## Requirements
+
+Node.js `^22.22.3 || ^24.15.0 || >=26.0.0` (required by Angular 22).
 
 ## Development server
 
@@ -16,7 +20,7 @@ Run `ng build` to build the project. The build artifacts will be stored in the `
 
 ## Running unit tests
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+This sample does not ship a configured test runner. The spec file `src/app/app.component.spec.ts` is kept for reference; running it requires adding a test runner (for example Angular's `@angular/build:unit-test` builder with Vitest or Karma).
 
 ## Running end-to-end tests
 
