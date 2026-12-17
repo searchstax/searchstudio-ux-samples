@@ -1,0 +1,114 @@
+// Shared colour tokens for the Smart Answers samples.
+// Every literal colour in the CSS files is assigned here and referenced by
+// variable in the page, widget, conversation, and feedback styles.
+
+// Neutrals
+$white: #ffffff;
+$transparent: transparent;
+
+// Standard page feedback colours
+$standard-icon: #969696;
+$standard-icon-active: #333333;
+$standard-separator: #dcdcdc;
+
+// Styled page palette — light mode
+$styled-ink-light: #14232b;
+$styled-body-light: #203237;
+$styled-muted-light: #52616d;
+$styled-page-light: #f7fbf8;
+$styled-border-light: #d3e0da;
+$styled-focus-light: #b45309;
+
+// Styled page palette — dark mode
+$styled-ink-dark: #e6f3ed;
+$styled-body-dark: #d9ebe4;
+$styled-muted-dark: #a9c2b8;
+$styled-accent-dark: #5fccba;
+$styled-accent-strong-dark: #8ee8d9;
+$styled-accent-bright-dark: #3eb59f;
+$styled-surface-dark: #12282e;
+$styled-page-dark: #0a161b;
+$styled-border-dark: #2b4748;
+$styled-focus-dark: #ffcf96;
+
+// Accent shades shared across light and dark widget surfaces
+$accent-base: #0a544b;
+$accent-deep: #073a34;
+$accent-gradient-end: #106a5c;
+$accent-bright-light: #0e6b5f;
+
+// Page and widget surfaces
+$nav-hover-surface: #e6f4ef;
+$input-surface: #f9fdfb;
+$input-hover-border: #b7cdc5;
+$inline-conversation-surface: #f4fbf8;
+$answer-link-surface: #eaf6f1;
+$answer-link-hover-surface: #ddf0e8;
+$message-border-light: #cfe2da;
+$back-button-color-light: #ffe2ae;
+$caution-text: #a12600;
+
+// Conversation gradients
+$dialog-gradient-start-light: #f6fcfa;
+$dialog-gradient-mid-light: #edf7f2;
+$dialog-gradient-end-light: #e4f1eb;
+$dark-dialog-gradient-start: #0b1c21;
+$dark-dialog-gradient-mid: #102529;
+$dark-dialog-gradient-end: #143236;
+$dark-header-gradient-start: #0b1f33;
+
+// Dark-mode surfaces
+$dark-input-surface: #0d1f24;
+$dark-surface-alt: #102428;
+$dark-surface-hover: #163236;
+$dark-link-hover: #1c4145;
+$dark-input-hover-border: #3c5a5b;
+
+// Feedback fallbacks
+$feedback-icon-fallback: #55606a;
+$feedback-active-fallback: #0b1f33;
+$feedback-focus-fallback: #b45309;
+$feedback-separator-fallback: #c8d2dc;
+$feedback-muted-fallback: #4b5f73;
+
+// Translucent accent shadows
+$accent-shadow-10: rgba(10, 84, 75, 0.1);
+$accent-shadow-18: rgba(10, 84, 75, 0.18);
+$accent-shadow-22: rgba(10, 84, 75, 0.22);
+$ink-shadow-05: rgba(20, 35, 43, 0.05);
+$ink-shadow-06: rgba(20, 35, 43, 0.06);
+$accent-glow-10: rgba(14, 107, 95, 0.1);
+$accent-focus-glow-16: rgba(14, 107, 95, 0.16);
+$focus-glow-08: rgba(180, 83, 9, 0.08);
+$focus-glow-12: rgba(180, 83, 9, 0.12);
+$dark-accent-glow-16: rgba(62, 181, 159, 0.16);
+$dark-shadow-08: rgba(11, 31, 51, 0.08);
+
+// Translucent white surfaces and borders
+$white-alpha-10: rgba(255, 255, 255, 0.1);
+$white-alpha-14: rgba(255, 255, 255, 0.14);
+$white-alpha-18: rgba(255, 255, 255, 0.18);
+$white-alpha-20: rgba(255, 255, 255, 0.2);
+$white-alpha-40: rgba(255, 255, 255, 0.4);
+$white-alpha-65: rgba(255, 255, 255, 0.65);
+$white-alpha-70: rgba(255, 255, 255, 0.7);
+$white-alpha-90: rgba(255, 255, 255, 0.9);
+$white-alpha-94: rgba(255, 255, 255, 0.94);
+
+// Dark translucent surfaces and backdrops
+$dark-surface-translucent-80: rgba(18, 40, 46, 0.8);
+$dark-message-bg: rgba(18, 40, 46, 0.96);
+$dark-input-container-bg: rgba(11, 28, 33, 0.94);
+$dark-backdrop-55: rgba(11, 31, 51, 0.55);
+$dark-backdrop-70: rgba(3, 10, 13, 0.7);
+
+// Neutral shadows
+$shadow-black-18: rgba(0, 0, 0, 0.18);
+$shadow-black-20: rgba(0, 0, 0, 0.2);
+$shadow-black-28: rgba(0, 0, 0, 0.28);
+$shadow-black-32: rgba(0, 0, 0, 0.32);
+$shadow-black-35: rgba(0, 0, 0, 0.35);
+
+// URL-encoded SVG icon colours (used inside data URLs)
+$svg-accent: "%230a544b";
+$svg-white: "%23ffffff";
